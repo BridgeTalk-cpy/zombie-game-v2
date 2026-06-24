@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 지금 우리 회사는",
+  "description": "사내 서바이벌 시뮬레이션 및 팀 빌딩 게임 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
